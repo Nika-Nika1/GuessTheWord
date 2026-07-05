@@ -1,0 +1,14 @@
+C:\Users\nikol\RiderProjects\Projects\Project N2\bin\Debug\net9.0\Project N2.exe
+C:\Users\nikol\RiderProjects\Projects\Project N2\bin\Debug\net9.0\Project N2.deps.json
+C:\Users\nikol\RiderProjects\Projects\Project N2\bin\Debug\net9.0\Project N2.runtimeconfig.json
+C:\Users\nikol\RiderProjects\Projects\Project N2\bin\Debug\net9.0\Project N2.dll
+C:\Users\nikol\RiderProjects\Projects\Project N2\bin\Debug\net9.0\Project N2.pdb
+C:\Users\nikol\RiderProjects\Projects\Project N2\obj\Debug\net9.0\Project N2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nikol\RiderProjects\Projects\Project N2\obj\Debug\net9.0\Project N2.AssemblyInfoInputs.cache
+C:\Users\nikol\RiderProjects\Projects\Project N2\obj\Debug\net9.0\Project N2.AssemblyInfo.cs
+C:\Users\nikol\RiderProjects\Projects\Project N2\obj\Debug\net9.0\Project N2.csproj.CoreCompileInputs.cache
+C:\Users\nikol\RiderProjects\Projects\Project N2\obj\Debug\net9.0\Project N2.dll
+C:\Users\nikol\RiderProjects\Projects\Project N2\obj\Debug\net9.0\refint\Project N2.dll
+C:\Users\nikol\RiderProjects\Projects\Project N2\obj\Debug\net9.0\Project N2.pdb
+C:\Users\nikol\RiderProjects\Projects\Project N2\obj\Debug\net9.0\Project N2.genruntimeconfig.cache
+C:\Users\nikol\RiderProjects\Projects\Project N2\obj\Debug\net9.0\ref\Project N2.dll

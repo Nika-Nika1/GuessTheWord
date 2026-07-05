@@ -1,0 +1,14 @@
+C:\Users\nikol\RiderProjects\Projects\GuessTheWord\bin\Debug\net9.0\GuessTheWord.exe
+C:\Users\nikol\RiderProjects\Projects\GuessTheWord\bin\Debug\net9.0\GuessTheWord.deps.json
+C:\Users\nikol\RiderProjects\Projects\GuessTheWord\bin\Debug\net9.0\GuessTheWord.runtimeconfig.json
+C:\Users\nikol\RiderProjects\Projects\GuessTheWord\bin\Debug\net9.0\GuessTheWord.dll
+C:\Users\nikol\RiderProjects\Projects\GuessTheWord\bin\Debug\net9.0\GuessTheWord.pdb
+C:\Users\nikol\RiderProjects\Projects\GuessTheWord\obj\Debug\net9.0\GuessTheWord.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nikol\RiderProjects\Projects\GuessTheWord\obj\Debug\net9.0\GuessTheWord.AssemblyInfoInputs.cache
+C:\Users\nikol\RiderProjects\Projects\GuessTheWord\obj\Debug\net9.0\GuessTheWord.AssemblyInfo.cs
+C:\Users\nikol\RiderProjects\Projects\GuessTheWord\obj\Debug\net9.0\GuessTheWord.csproj.CoreCompileInputs.cache
+C:\Users\nikol\RiderProjects\Projects\GuessTheWord\obj\Debug\net9.0\GuessTheWord.dll
+C:\Users\nikol\RiderProjects\Projects\GuessTheWord\obj\Debug\net9.0\refint\GuessTheWord.dll
+C:\Users\nikol\RiderProjects\Projects\GuessTheWord\obj\Debug\net9.0\GuessTheWord.pdb
+C:\Users\nikol\RiderProjects\Projects\GuessTheWord\obj\Debug\net9.0\GuessTheWord.genruntimeconfig.cache
+C:\Users\nikol\RiderProjects\Projects\GuessTheWord\obj\Debug\net9.0\ref\GuessTheWord.dll

@@ -1,5 +1,5 @@
 ﻿using System.Net.Sockets;
-string[] words = ["gela","computer","human","animal"];
+string[] words = ["gela","computer","human","animal","programming","youtube","instagram","house", "smile", "planet", "bridge", "orange", "forest", "rocket", "computer", "elephant", "keyboard", "mountain", "adventure"];
 var random = new Random().Next(0,words.Length-1);
 string word = words[random];
 int countTryes = 6;
@@ -53,6 +53,7 @@ while (countTryes > 0)
 if (countTryes == 0)
 {
     Console.WriteLine("You Failed");
+    Console.WriteLine($"The word was {word}");
 }
 
 

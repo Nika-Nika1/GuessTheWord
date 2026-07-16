@@ -6,6 +6,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Project N2", "Project N2\Pr
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GuessTheWord", "GuessTheWord\GuessTheWord.csproj", "{BDD6995D-8FC5-4715-BE5B-9DC1B435869C}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RGP Game", "RGP Game\RGP Game.csproj", "{C1CFF5F8-62D7-479F-9E10-5C70B2A65C18}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -24,5 +26,9 @@ Global
 		{BDD6995D-8FC5-4715-BE5B-9DC1B435869C}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{BDD6995D-8FC5-4715-BE5B-9DC1B435869C}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{BDD6995D-8FC5-4715-BE5B-9DC1B435869C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C1CFF5F8-62D7-479F-9E10-5C70B2A65C18}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C1CFF5F8-62D7-479F-9E10-5C70B2A65C18}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C1CFF5F8-62D7-479F-9E10-5C70B2A65C18}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C1CFF5F8-62D7-479F-9E10-5C70B2A65C18}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal

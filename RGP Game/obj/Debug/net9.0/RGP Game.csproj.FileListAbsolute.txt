@@ -1,0 +1,15 @@
+C:\Users\nikol\RiderProjects\Projects\RGP Game\bin\Debug\net9.0\RGP Game.exe
+C:\Users\nikol\RiderProjects\Projects\RGP Game\bin\Debug\net9.0\RGP Game.deps.json
+C:\Users\nikol\RiderProjects\Projects\RGP Game\bin\Debug\net9.0\RGP Game.runtimeconfig.json
+C:\Users\nikol\RiderProjects\Projects\RGP Game\bin\Debug\net9.0\RGP Game.dll
+C:\Users\nikol\RiderProjects\Projects\RGP Game\bin\Debug\net9.0\RGP Game.pdb
+C:\Users\nikol\RiderProjects\Projects\RGP Game\obj\Debug\net9.0\RGP Game.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nikol\RiderProjects\Projects\RGP Game\obj\Debug\net9.0\RGP Game.AssemblyInfoInputs.cache
+C:\Users\nikol\RiderProjects\Projects\RGP Game\obj\Debug\net9.0\RGP Game.AssemblyInfo.cs
+C:\Users\nikol\RiderProjects\Projects\RGP Game\obj\Debug\net9.0\RGP Game.csproj.CoreCompileInputs.cache
+C:\Users\nikol\RiderProjects\Projects\RGP Game\obj\Debug\net9.0\RGP Game.sourcelink.json
+C:\Users\nikol\RiderProjects\Projects\RGP Game\obj\Debug\net9.0\RGP Game.dll
+C:\Users\nikol\RiderProjects\Projects\RGP Game\obj\Debug\net9.0\refint\RGP Game.dll
+C:\Users\nikol\RiderProjects\Projects\RGP Game\obj\Debug\net9.0\RGP Game.pdb
+C:\Users\nikol\RiderProjects\Projects\RGP Game\obj\Debug\net9.0\RGP Game.genruntimeconfig.cache
+C:\Users\nikol\RiderProjects\Projects\RGP Game\obj\Debug\net9.0\ref\RGP Game.dll
